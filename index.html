@@ -315,6 +315,23 @@ header{height:84px}
   .hero-title{font-size:clamp(76px,8.2vw,160px)}
 }
 
+/* Larger official social links */
+@media(min-width:761px){
+  .about-inner{grid-template-columns:minmax(0,1fr) minmax(420px,40%)}
+  .social{gap:20px}
+  .social a{
+    min-height:clamp(90px,6.5vw,120px);
+    padding:0 clamp(20px,2vw,36px);
+    font-size:clamp(23px,2vw,36px);gap:14px;
+  }
+  .social a svg{width:clamp(30px,2.5vw,44px);height:clamp(30px,2.5vw,44px)}
+  .social a .external{font-size:clamp(20px,1.5vw,28px)}
+}
+@media(max-width:760px){
+  .social a{min-height:68px;font-size:20px;padding:0 14px}
+  .social a svg{width:24px;height:24px}
+}
+
 </style>
 </head>
 <body>
