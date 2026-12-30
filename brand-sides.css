@@ -1,64 +1,54 @@
-/* Studio artwork runs along the page edges at each section. */
+/* Warm studio colors and diagonal color fields across the site. */
 .hero,.games,.about{position:relative;isolation:isolate}
 .hero,.games{
   background-color:#fcf8ef;
-  background-image:radial-gradient(#17171712 1px,transparent 1px);
-  background-size:22px 22px;
+  background-image:linear-gradient(125deg,#f2e5bb 0%,#fcf8ef 27%,#fffaf2 64%,#f4e8c7 100%);
 }
 .hero::before,.hero::after,.games::before,.games::after,
 .about::before,.about::after{
   content:"";position:absolute;top:0;bottom:0;
-  width:clamp(34px,8vw,150px);pointer-events:none;z-index:-1;
-  background-size:100% auto;background-repeat:repeat-y;
-  background-position:center;
+  width:clamp(44px,13vw,250px);z-index:-1;pointer-events:none;
 }
-.hero::before,.games::before,.about::before{left:0;background-image:url("assets/rail-left.png")}
-.hero::after,.games::after,.about::after{right:0;background-image:url("assets/rail-right.png")}
-.games::before,.games::after{background-position:center 28px}
-.about::before{background-image:url("assets/rail-left-dark.png")}
-.about::after{background-image:url("assets/rail-right-dark.png")}
+.hero::before,.games::before,.about::before{
+  left:0;
+  clip-path:polygon(0 0,100% 0,18% 100%,0 100%);
+  background:linear-gradient(125deg,#ead8a2,#f7e8bc);
+}
+.hero::after,.games::after,.about::after{
+  right:0;
+  clip-path:polygon(82% 0,100% 0,100% 100%,0 100%);
+  background:linear-gradient(125deg,#f5e4b0,#e8d39a);
+}
+.games::before,.games::after{opacity:.42}
+.about::before,.about::after{
+  background:linear-gradient(125deg,#343026,#242119);
+}
 .hero-banner{
   position:relative;display:flex;align-items:center;justify-content:center;
   gap:clamp(8px,1.8vw,26px);
-  width:min(1120px,calc(100% - clamp(76px,18vw,320px)));
-  aspect-ratio:3 / 1;min-height:0;margin-inline:auto;padding:0;
+  width:min(1000px,calc(100% - clamp(76px,24vw,360px)));
+  aspect-ratio:4 / 1;min-height:0;margin-inline:auto;padding:0;
   background:none;
 }
 .hero-banner::before,.hero-banner::after{
   content:"";position:absolute;left:3%;right:3%;height:2px;
   background:#17171719;pointer-events:none;
 }
-.hero-banner::before{top:16%}
-.hero-banner::after{bottom:16%}
-.hero-banner .brand-icon{display:block;width:25%;max-width:none;height:auto;flex:none}
-.hero-banner .brand-wordmark{display:block;width:46%;max-width:none;height:auto;flex:none}
+.hero-banner::before{top:12%}
+.hero-banner::after{bottom:12%}
+.hero-banner .brand-icon{display:block;width:23%;max-width:none;height:auto;flex:none}
+.hero-banner .brand-wordmark{display:block;width:43%;max-width:none;height:auto;flex:none}
 .hero-banner .brand-divider{
   width:clamp(3px,.4vw,6px);height:auto;aspect-ratio:1 / 11;
   background:var(--yellow);border-radius:5px;flex:none;
 }
-@media(min-width:1100px){
-  .games .wrap{width:min(1120px,calc(100% - clamp(180px,20vw,340px)))}
+.hero .hero-inner,.games .wrap,.about .wrap{
+  width:min(1120px,calc(100% - clamp(96px,24vw,360px)));
 }
 @media(max-width:760px){
   .hero::before,.hero::after,.games::before,.games::after,
-  .about::before,.about::after{width:15px}
-  .hero-banner{width:calc(100% - 42px)}
+  .about::before,.about::after{width:22px}
+  .hero-banner{width:calc(100% - 52px);aspect-ratio:3 / 1}
+  .hero .hero-inner,.games .wrap,.about .wrap{width:calc(100% - 52px)}
 }
 
-/* Keep each section's edge artwork separate and clear of the text. */
-.hero::before,.hero::after,.games::before,.games::after,
-.about::before,.about::after{
-  width:clamp(34px,7vw,120px);
-  background-size:contain;
-  background-repeat:no-repeat;
-  background-position:left center;
-}
-.hero::after,.games::after,.about::after{background-position:right center}
-.hero .hero-inner,.games .wrap,.about .wrap{
-  width:min(1120px,calc(100% - clamp(96px,20vw,300px)));
-}
-@media(max-width:760px){
-  .hero::before,.hero::after,.games::before,.games::after,
-  .about::before,.about::after{width:15px}
-  .hero .hero-inner,.games .wrap,.about .wrap{width:calc(100% - 42px)}
-}
