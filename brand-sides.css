@@ -152,3 +152,53 @@ header{height:84px}
   .social a{font-size:16px}
   .foot small,.foot nav{font-size:12px}
 }
+
+/* Studio identity and distribution information */
+.hero-visual{height:clamp(350px,34vw,620px);object-position:center 52%}
+.hero-copy{max-width:min(45%,650px)}
+.hero-kicker{
+  font-size:clamp(14px,1.15vw,19px)!important;
+  font-weight:850!important;letter-spacing:.16em;color:#6b5000;
+  margin:0 0 12px!important;
+}
+.hero-title{font-size:clamp(44px,4.6vw,78px);line-height:1.18;margin:0 0 16px}
+.hero-copy>p:not(.hero-kicker){max-width:560px}
+.hero-layout{background:linear-gradient(90deg,#fcf8effa 0%,#fcf8eff5 28%,#fcf8efb8 40%,transparent 62%)}
+.visual-caption{
+  position:absolute;right:var(--gutter);bottom:16px;
+  color:#fffaf0;background:#171717bb;border-radius:4px;
+  font-size:12px;padding:4px 9px;
+}
+.games{padding-block:clamp(40px,4.5vw,76px)}
+.section-intro{gap:18px;margin-bottom:24px}
+.section-title h2{font-size:clamp(34px,3.4vw,58px)}
+.section-intro p{font-size:17px}
+.game-list{gap:clamp(16px,2vw,36px)}
+.game-list .game-row,.game-list .game-row:nth-child(3){
+  display:flex;flex-direction:column;align-items:stretch;gap:0;
+  padding:clamp(18px,2vw,32px);border:1px solid #d6d0c2;
+  border-top:4px solid #ffc400;border-radius:8px;background:#fffaf0;
+}
+.platform-label{font-size:15px;font-weight:850;letter-spacing:.13em;color:#755700;margin-bottom:14px}
+.game-list .game-row>div:last-child{
+  display:flex;flex-direction:column;align-items:flex-start;
+  flex:1;padding:0;
+}
+.game-list .game-name{font-size:clamp(23px,2.1vw,36px)}
+.game-list .game-desc{font-size:clamp(15px,1.15vw,19px);margin:8px 0 16px}
+.game-list .game-state{margin-top:auto;font-size:15px}
+.about-inner{align-items:center}
+@media(max-width:760px){
+  .hero-visual{height:auto;object-position:center}
+  .hero-layout{background:#fcf8ef}
+  .hero-copy{max-width:none}
+  .hero-title{font-size:clamp(34px,9vw,48px)}
+  .visual-caption{display:none}
+  .section-intro{display:block}
+  .section-title h2{font-size:32px}
+  .section-intro p{margin-top:6px;font-size:15px}
+  .game-list{grid-template-columns:1fr;gap:12px}
+  .game-list .game-row,.game-list .game-row:nth-child(3){padding:16px 18px}
+  .platform-label{margin-bottom:6px;font-size:13px}
+  .game-list .game-desc{margin-bottom:10px}
+}
