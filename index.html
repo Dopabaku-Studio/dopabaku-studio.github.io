@@ -332,10 +332,31 @@ header{height:84px}
   .social a svg{width:24px;height:24px}
 }
 
+/* Header brand and navigation */
+header{height:96px}
+.brand{gap:16px;flex-shrink:0}
+.brand img{
+  width:88px;height:auto;aspect-ratio:959 / 594;
+  object-fit:contain;border:1px solid #555047;border-radius:14px;
+}
+.brand-copy strong{font-size:27px;line-height:1.15}
+.brand-copy small{font-size:13px;letter-spacing:.12em;margin-top:4px}
+.links{gap:18px}
+.links a{font-size:19px;padding:12px 24px}
+@media(max-width:760px){
+  header{height:72px}
+  .brand{gap:8px}
+  .brand img{width:46px;border-radius:8px}
+  .brand-copy strong{font-size:16px}
+  .brand-copy small{font-size:8px;letter-spacing:.04em}
+  .links{gap:5px}
+  .links a{font-size:12px;padding:8px 9px}
+}
+
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#top" aria-label="ドパ爆 DOPABAKU STUDIO"><img src="assets/logo-mark.png" alt=""><span class="brand-copy"><strong>ドパ爆</strong><small>DOPABAKU STUDIO</small></span></a><nav class="links" aria-label="メインナビゲーション"><a href="#games">ゲーム</a><a href="#about">スタジオ</a><a href="support.html">サポート</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#top" aria-label="ドパ爆 DOPABAKU STUDIO"><img src="assets/brand-icon.png" alt=""><span class="brand-copy"><strong>ドパ爆</strong><small>DOPABAKU STUDIO</small></span></a><nav class="links" aria-label="メインナビゲーション"><a href="#games">ゲーム</a><a href="#about">スタジオ</a><a href="support.html">サポート</a></nav></div></header>
 <main id="top">
 <section class="hero">
   <img class="hero-visual" src="assets/studio-visual-1.webp" alt="">
