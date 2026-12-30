@@ -355,15 +355,20 @@ header{height:96px}
 
 </style>
 <style>
-.hero-visual{object-fit:contain;object-position:65% center;background:#fcf8ef}
-@media(min-width:761px){.hero-layout{background:linear-gradient(90deg,rgba(252,248,239,.99) 0%,rgba(252,248,239,.94) 23%,rgba(252,248,239,.72) 34%,rgba(252,248,239,.25) 43%,transparent 54%)}}
+.hero-media{display:block}
+.hero-visual{object-fit:contain;object-position:center;background:#fcf8ef}
+@media(min-width:761px){.hero-layout{background:transparent}}
+@media(max-width:760px){.hero-visual{width:min(100%,460px);height:auto;aspect-ratio:auto;object-fit:contain;margin-inline:auto}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#top" aria-label="ドパ爆 DOPABAKU STUDIO"><img src="assets/brand-icon.png" alt=""><span class="brand-copy"><strong>ドパ爆</strong><small>DOPABAKU STUDIO</small></span></a><nav class="links" aria-label="メインナビゲーション"><a href="#games">ゲーム</a><a href="#about">スタジオ</a><a href="support.html">サポート</a></nav></div></header>
 <main id="top">
 <section class="hero">
-  <img class="hero-visual" src="assets/studio-hero-runner.png" alt="走るドパ爆のマスコット">
+  <picture class="hero-media">
+    <source media="(max-width:760px)" srcset="assets/studio-hero-mobile.png">
+    <img class="hero-visual" src="assets/studio-hero-wide.png" alt="走るドパ爆のマスコット">
+  </picture>
   <div class="hero-layout">
     <div class="hero-copy">
       <p class="hero-kicker">DOPABAKU STUDIO</p><h1 class="hero-title">ドパ爆のゲーム</h1>
