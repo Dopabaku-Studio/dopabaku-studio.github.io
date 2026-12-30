@@ -358,7 +358,7 @@ header{height:96px}
 .hero-media{display:block}
 .hero-visual{object-fit:contain;object-position:center;background:#fcf8ef}
 @media(min-width:761px){.hero-layout{background:transparent}}
-@media(max-width:760px){.hero-visual{width:min(100%,460px);height:auto;aspect-ratio:auto;object-fit:contain;margin-inline:auto}}
+@media(max-width:760px){.hero-visual{width:min(100%,460px);height:clamp(400px,112vw,520px);aspect-ratio:8/9;object-fit:cover;object-position:center 50%;margin-inline:auto;background:#171717}}
 </style>
 </head>
 <body>
@@ -366,7 +366,7 @@ header{height:96px}
 <main id="top">
 <section class="hero">
   <picture class="hero-media">
-    <source media="(max-width:760px)" srcset="assets/studio-hero-mobile-v2.png">
+    <source media="(max-width:760px)" srcset="assets/studio-hero-mobile-dark.png">
     <img class="hero-visual" src="assets/studio-hero-wide.png" alt="走るドパ爆のマスコット">
   </picture>
   <div class="hero-layout">
