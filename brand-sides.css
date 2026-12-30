@@ -1,11 +1,28 @@
 /* Keep the supplied banner and its side artwork at their natural proportions. */
 .hero-banner{
-  display:block;
-  width:100%;
-  max-width:1120px;
-  height:auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(12px,2vw,28px);
+  position:relative;
+  width:min(1120px,100%);
+  min-height:clamp(150px,25vw,340px);
   margin-inline:auto;
+  padding:20px 13%;
 }
+.hero-banner .brand-icon{width:36%;max-width:290px;height:auto;display:block}
+.hero-banner .brand-wordmark{width:56%;max-width:460px;height:auto;display:block}
+.hero-banner .brand-divider{
+  width:5px;height:clamp(30px,5vw,66px);background:var(--yellow);
+  border-radius:5px;flex:none;
+}
+.hero-banner::before,.hero-banner::after{
+  content:"";position:absolute;top:50%;width:clamp(24px,5vw,60px);
+  transform:translateY(-50%);background-position:center;
+  background-size:contain;background-repeat:no-repeat;pointer-events:none;
+}
+.hero-banner::before{left:0;aspect-ratio:214/472;background-image:url("assets/side-left.png")}
+.hero-banner::after{right:0;aspect-ratio:160/500;background-image:url("assets/side-right.png")}
 .games{position:relative}
 @media(min-width:1100px){
   .games .wrap{width:min(1400px,calc(100% - 200px))}
