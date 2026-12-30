@@ -241,3 +241,57 @@ header{height:84px}
   .social a{min-height:54px;font-size:16px;padding:0 12px;gap:8px}
   .social a svg{width:19px;height:19px}
 }
+
+/* Hero typography */
+@media(min-width:1000px){
+  .hero-visual{height:clamp(440px,37vw,700px)}
+  .hero-copy{max-width:50%}
+  .hero-title{
+    font-size:clamp(58px,6.2vw,124px);
+    line-height:1.1;letter-spacing:-.055em;
+    white-space:nowrap;margin-bottom:clamp(20px,1.8vw,34px);
+  }
+  .hero-kicker{font-size:clamp(17px,1.4vw,26px)!important;margin-bottom:16px!important}
+  .hero-copy>p:not(.hero-kicker){
+    font-size:clamp(21px,1.7vw,32px);
+    max-width:660px;line-height:1.6;
+  }
+  .hero .action-row{margin-top:clamp(24px,2vw,38px)}
+  .hero .button{font-size:clamp(17px,1.25vw,22px);min-height:60px;padding:0 25px}
+  .hero-layout{
+    background:linear-gradient(90deg,#fcf8effc 0%,#fcf8eff5 34%,#fcf8efb8 47%,transparent 68%);
+  }
+}
+@media(min-width:761px) and (max-width:999px){
+  .hero-copy{max-width:58%}
+  .hero-title{font-size:clamp(42px,6vw,58px)}
+}
+
+/* Prominent social links */
+@media(min-width:761px){
+  .about-inner{grid-template-columns:minmax(0,1fr) minmax(400px,480px)}
+}
+.social{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.social a{
+  min-height:78px;padding:0 20px;font-size:22px;font-weight:850;
+  border:2px solid #ffc400;border-radius:10px;
+}
+.social a:first-child{background:#ffc400;color:#171717}
+.social a:first-child .external{color:#171717}
+.social a:last-child{background:#fff8e8;color:#171717;border-color:#fff8e8}
+.social a:last-child .external{color:#514631}
+.social a svg{width:28px;height:28px}
+.social a .external{font-size:20px}
+.social a:hover,.social a:focus-visible{background:#171717;color:#ffc400;border-color:#ffc400}
+.social a:hover .external,.social a:focus-visible .external{color:#ffc400}
+@media(max-width:760px){
+  .social{gap:10px}
+  .social a{min-height:58px;font-size:17px;padding:0 12px;gap:8px}
+  .social a svg{width:21px;height:21px}
+  .social a .external{font-size:16px}
+}
+
+@media(min-width:1000px){
+  .hero-copy{max-width:53%}
+  .hero-title{font-size:clamp(76px,8.2vw,160px)}
+}
