@@ -1,28 +1,28 @@
-/* Keep the supplied banner and its side artwork at their natural proportions. */
+/* Generated banner artwork, with the original logo kept at its native ratio. */
+.hero{background:#fcf8ef}
 .hero-banner{
+  position:relative;
   display:flex;
   align-items:center;
   justify-content:center;
-  gap:clamp(12px,2vw,28px);
-  position:relative;
-  width:min(1120px,100%);
-  min-height:clamp(150px,25vw,340px);
+  gap:clamp(8px,1.8vw,26px);
+  width:min(1500px,100%);
+  aspect-ratio:3 / 1;
+  min-height:0;
   margin-inline:auto;
-  padding:20px 13%;
+  padding:0;
+  background:#fcf8ef url("assets/studio-banner-background.png") center / contain no-repeat;
 }
-.hero-banner .brand-icon{width:36%;max-width:290px;height:auto;display:block}
-.hero-banner .brand-wordmark{width:56%;max-width:460px;height:auto;display:block}
+.hero-banner .brand-icon{
+  display:block;width:21%;max-width:none;height:auto;flex:none;
+}
+.hero-banner .brand-wordmark{
+  display:block;width:39%;max-width:none;height:auto;flex:none;
+}
 .hero-banner .brand-divider{
-  width:5px;height:clamp(30px,5vw,66px);background:var(--yellow);
-  border-radius:5px;flex:none;
+  width:clamp(3px,.4vw,6px);height:auto;aspect-ratio:1 / 11;
+  background:var(--yellow);border-radius:5px;flex:none;
 }
-.hero-banner::before,.hero-banner::after{
-  content:"";position:absolute;top:50%;width:clamp(24px,5vw,60px);
-  transform:translateY(-50%);background-position:center;
-  background-size:contain;background-repeat:no-repeat;pointer-events:none;
-}
-.hero-banner::before{left:0;aspect-ratio:214/472;background-image:url("assets/side-left.png")}
-.hero-banner::after{right:0;aspect-ratio:160/500;background-image:url("assets/side-right.png")}
 .games{position:relative}
 @media(min-width:1100px){
   .games .wrap{width:min(1400px,calc(100% - 200px))}
