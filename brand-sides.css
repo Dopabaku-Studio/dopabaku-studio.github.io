@@ -1,0 +1,33 @@
+/* Keep the supplied banner and its side artwork at their natural proportions. */
+.hero-banner{
+  display:block;
+  width:100%;
+  max-width:1120px;
+  height:auto;
+  margin-inline:auto;
+}
+.games{position:relative}
+@media(min-width:1100px){
+  .games .wrap{width:min(1400px,calc(100% - 200px))}
+  .games::before,.games::after{
+    content:"";
+    position:absolute;
+    top:50%;
+    width:68px;
+    transform:translateY(-50%);
+    pointer-events:none;
+    background-position:center;
+    background-size:contain;
+    background-repeat:no-repeat;
+  }
+  .games::before{
+    left:max(16px,calc((100% - 1400px)/4 - 34px));
+    aspect-ratio:214/472;
+    background-image:url("assets/side-left.png");
+  }
+  .games::after{
+    right:max(16px,calc((100% - 1400px)/4 - 34px));
+    aspect-ratio:160/500;
+    background-image:url("assets/side-right.png");
+  }
+}
